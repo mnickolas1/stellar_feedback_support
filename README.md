@@ -6,7 +6,9 @@ Builds the stellar feedback tables used by
 
 Published stellar evolutionary tracks, model atmospheres and supernova ejecta go in; a single HDF5
 file comes out, holding the wind, radiative and SN budget of a star as a function of metallicity,
-initial mass and age. A separate script generates the band-averaged dust and photoionisation
+initial mass and age. 
+
+A separate script generates the band-averaged dust and photoionisation
 opacities that are compiled into the radiative transfer module.
 
 Contents
