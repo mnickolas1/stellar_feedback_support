@@ -27,12 +27,12 @@ Python 3 with `numpy`, `scipy`, `h5py` and `astropy`.
 Input data
 ----------
 
-Not included; fetch it and arrange it as below.
+The grain model `Draine_dust.txt` (Draine 2003) is committed here. The stellar data is not
+included; fetch it and arrange it as below.
 
 - Stellar evolutionary tracks and SN ejecta: PARSEC v2.0 (Nguyen et al. 2022; Costa et al. 2025)
 - Hot model atmospheres: OSTAR2002 and BSTAR2006 (Lanz & Hubeny 2003, 2007)
 - Cool model atmospheres: ATLAS9, CDBS `ck*.fits` distribution (Castelli & Kurucz 2003)
-- Grain model: Draine (2003), saved next to the scripts as `Draine_dust.txt`
 
 ```
 Winds/all_tracks/**/*.TAB
@@ -60,3 +60,4 @@ python Band_opacities.py > band_tables.c
 
 Details of the table construction, the HDF5 layout and the opacity averaging are on the
 [wiki](https://github.com/mnickolas1/stellar_feedback_support/wiki).
+
